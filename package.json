@@ -1,0 +1,23 @@
+{
+    "name": "aprendiendo-node",
+    "version": "1.0.0",
+    "description": "ejemplo: proyecto red social",
+    "main": "apuntes.js",
+    "type": "module",
+    "scripts": {
+        "start": "node apuntes.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "node tema"
+    },
+    "author": "natalia ordoñez",
+    "license": "ISC",
+    "devDependencies": {
+        "@faker-js/faker": "^10.0.0"
+    },
+    "dependencies": {
+        "lodash": "^4.17.21"
+    }
+}
